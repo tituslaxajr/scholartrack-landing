@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Letter to School Founders · ScholarTrack</title>
+<meta name="description" content="An open letter from the ScholarTrack team to school founders and leaders. Tell us what's hard about running your school.">
+<meta property="og:title" content="Dear school founders and leaders, a letter from ScholarTrack">
+<meta property="og:description" content="Tell us what's hard about running your school. We'll build ScholarTrack around your answers.">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Urbanist:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #000435;      /* brand-midnight (tokens.css, design-system zip) */
+    --gold: #E4B55D;      /* brand-gold */
+    --teal: #004466;      /* brand-deep-teal, focus */
+    --sunrise: linear-gradient(160deg, #E1DED9 0%, #E4B55D 100%);
+    --deep-gold: #7A5A1C; /* link */
+    --ink: #363B55;       /* softened Midnight for body copy (10.8:1 on paper); headings stay --navy */
+    --muted: #4F5562;     /* ink-muted */
+    --desk: #EFEDEA;      /* page-bg */
+    --paper: #fffdf8;
+    --rule: #E1DED9;      /* border-subtle */
+    --font-body: "DM Sans", Georgia, sans-serif;
+    --font-head: "Urbanist", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.75;
+    color: var(--ink);
+    background: var(--desk);
+    -webkit-font-smoothing: antialiased;
+    padding: 48px 16px 64px;
+  }
+  a { color: var(--deep-gold); }
+
+  .sheet {
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: var(--paper);
+    background-image: var(--grain), var(--fibers), radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.6), transparent 60%), radial-gradient(ellipse at 80% 100%, rgba(214,200,170,.18), transparent 55%);
+    background-size: 220px 220px, 600px 600px, 100% 100%, 100% 100%;
+    padding: 72px 80px 80px;
+    box-shadow: 0 1px 3px rgba(0,4,53,.08), 0 18px 40px -24px rgba(0,4,53,.25);
+  }
+  /* Paper texture: fine grain + soft fibre mottling, generated inline (no image files) */
+  :root {
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .36 0 0 0 0 .26 0 0 0 .11 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    --fibers: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .05' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .47 0 0 0 0 .33 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  }
+
+  /* Letterhead */
+  .letterhead {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding-bottom: 20px; margin-bottom: 44px;
+    border-bottom: 1px solid var(--gold);
+  }
+  .brand { display: inline-flex; align-items: center; gap: 10px; }
+  .brand img { width: 26px; height: 29px; }
+  .brand-word { font-family: var(--font-head); font-weight: 700; font-size: 21px; letter-spacing: -0.02em; color: var(--navy); }
+  .brand-word span { color: var(--gold); }
+  .date { font-size: 15px; color: var(--muted); }
+
+  .to { font-size: 15px; color: var(--muted); margin: 0 0 32px; line-height: 1.6; }
+  .salutation { font-family: var(--font-head); font-size: clamp(28px, 4.6vw, 36px); line-height: 1.2; letter-spacing: -0.02em; color: var(--navy); font-weight: 700; margin: 0 0 30px; }
+  p { margin: 0 0 1.2em; }
+  strong { color: var(--navy); font-weight: 500; }
+
+  ol.asks { margin: 0 0 1.2em; padding-left: 1.4em; }
+  ol.asks li { margin-bottom: .5em; padding-left: .3em; }
+  ol.asks li::marker { color: var(--deep-gold); font-weight: 500; }
+
+  .signoff { margin-top: 40px; }
+  .signoff p { margin: 0; }
+  .signature { font-family: var(--font-head); font-weight: 700; font-size: 20px; color: var(--navy); margin-top: 18px !important; }
+
+  /* Reply section */
+  .ps {
+    margin-top: 64px; padding-top: 40px;
+    border-top: 1px dashed var(--rule);
+  }
+  .ps-label { font-family: var(--font-head); font-weight: 700; color: var(--navy); }
+
+  .reply-toggle {
+    display: inline-flex; align-items: center; gap: 10px;
+    font: inherit; font-size: 16px; font-weight: 500; color: var(--navy);
+    background: transparent; border: 1px solid #CFCAC2; border-radius: 4px;
+    padding: 10px 18px; margin-top: 4px; cursor: pointer;
+    transition: border-color .2s, background .2s;
+  }
+  .reply-toggle:hover { background: #FAF9F7; border-color: var(--navy); }
+  .reply-toggle svg { width: 14px; height: 14px; transition: transform .3s ease; }
+  .reply-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+  /* Expanding reply slip: same paper family, a shade warmer, like a tear-off reply card */
+  .reply-wrap { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s ease; }
+  .reply-wrap.open { grid-template-rows: 1fr; }
+  .reply-inner { overflow: hidden; }
+  .reply-slip {
+    margin-top: 24px;
+    background: var(--grain) 0 0 / 220px 220px, #f8f3e9;
+    border: 1px solid #E1DED9;
+    border-radius: 6px;
+    padding: 36px 40px 40px;
+  }
+  .reply-slip-head {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    font-size: 14px; color: var(--muted);
+    border-bottom: 1px solid #E1DED9; padding-bottom: 14px; margin-bottom: 28px;
+  }
+  .reply-slip-head strong { font-family: var(--font-head); font-weight: 700; font-size: 20px; color: var(--navy); letter-spacing: -0.01em; }
+  @media (prefers-reduced-motion: reduce) { .reply-wrap, .reply-toggle svg { transition: none; } }
+
+  form { margin: 0; }
+  .q { margin-bottom: 30px; }
+  .q > label, .q legend {
+    display: block; font-weight: 500; color: var(--navy); margin-bottom: 4px; padding: 0;
+  }
+  .q .note { font-size: 15px; color: var(--muted); margin: 0 0 8px; line-height: 1.5; }
+  .optional { font-weight: 400; color: var(--muted); font-size: 15px; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+
+  input[type=text], input[type=email], select, textarea {
+    width: 100%; font: inherit; font-size: 17px; color: var(--ink);
+    background: transparent; border: 0; border-bottom: 1px solid #CFCAC2;
+    border-radius: 0; padding: 6px 2px; line-height: 1.6;
+  }
+  select { appearance: none; background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%234F5562' stroke-width='1.5'/%3E%3C/svg%3E") right 4px center / 11px no-repeat; padding-right: 22px; }
+  textarea {
+    resize: vertical; min-height: 140px; padding: 0 2px;
+    border: 0;
+    line-height: 34px;
+    background-image: linear-gradient(transparent 33px, #CFCAC2 33px, #CFCAC2 34px);
+    background-size: 100% 34px;
+    background-attachment: local;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--navy); }
+  textarea:focus { background-image: linear-gradient(transparent 33px, var(--navy) 33px, var(--navy) 34px); }
+  :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+  .pair .q { margin-bottom: 22px; }
+  .pair label { font-size: 15px; }
+
+  .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 24px; margin-top: 8px; }
+  .checks label, .consent { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.5; cursor: pointer; }
+  .checks input, .consent input { width: 17px; height: 17px; margin: 3px 0 0; accent-color: var(--navy); flex: none; }
+  .consent { color: var(--muted); font-size: 15px; margin: 4px 0 32px; }
+
+  button {
+    font: inherit; font-weight: 500; font-size: 17px;
+    background: var(--sunrise); color: var(--navy); font-family: var(--font-head); font-weight: 700;
+    border: 0; border-radius: 4px; padding: 12px 26px; cursor: pointer;
+  }
+  button:hover { filter: brightness(.95); }
+  button:disabled { opacity: .7; cursor: default; }
+  .req-note { font-size: 14px; color: var(--muted); margin-left: 14px; }
+  .form-error { color: #a3332b; font-size: 15px; margin: 14px 0 0; display: none; }
+  .hp { position: absolute; left: -9999px; }
+
+  .thanks { display: none; }
+  .thanks p:first-child { font-size: 20px; color: var(--navy); font-weight: 500; }
+  form.sent .form-body { display: none; }
+  form.sent .thanks { display: block; }
+
+  footer { max-width: 720px; margin: 24px auto 0; text-align: center; font-size: 14px; color: var(--muted); }
+
+  @media (max-width: 640px) {
+    body { padding: 0; font-size: 17px; background: var(--paper); }
+    .sheet { min-height: 100vh; }
+    .sheet { padding: 36px 20px 48px; box-shadow: none; }
+    .letterhead { margin-bottom: 32px; }
+    .pair, .checks { grid-template-columns: 1fr; }
+    .reply-slip { padding: 24px 18px 28px; margin-inline: -4px; }
+    .reply-slip-head span { display: none; }
+    footer { padding: 0 20px 32px; margin-top: 0; }
+  }
+</style>
+</head>
+<body>
+
+<main class="sheet">
+  <header class="letterhead">
+    <span class="brand">
+      <img src="assets/mark.svg" alt="" width="26" height="29">
+      <span class="brand-word">Scholar<span>Track</span></span>
+    </span>
+    <span class="date">November 2026</span>
+  </header>
+
+  <p class="to">To the founders, owners, principals and administrators of our schools</p>
+
+  <p class="salutation">Dear school founders and leaders,</p>
+
+  <p>We're Cortanatech Solutions, the team building ScholarTrack, a school management system for schools like yours.</p>
+
+  <p>Thank you for running a school. It's harder than most people imagine. Whether you have 50 students or 5,000, <strong>your work matters.</strong></p>
+
+  <p>We suspect a lot of your time goes to enrollments, tuition, grades, attendance, reports and letters to parents, spread across notebooks, spreadsheets and group chats. But that's only our guess. We'd rather hear it from you:</p>
+
+  <ol class="asks">
+    <li>What part of running your school takes up more time than it should?</li>
+    <li>What do you wish you could see or know about your school at a glance?</li>
+    <li>If a school system could take one headache off your plate tomorrow, which would it be?</li>
+  </ol>
+
+  <p>There are no wrong answers. A real person on our team reads every reply, and what you tell us will shape what ScholarTrack becomes.</p>
+
+  <div class="signoff">
+    <p>With gratitude,</p>
+    <p class="signature">The ScholarTrack team</p>
+  </div>
+
+  <section class="ps" id="reply">
+    <p><span class="ps-label">P.S.</span> Got five minutes? Write back right here, as much or as little as you like. We'll only use what you share to shape ScholarTrack, never sell or pass it on.</p>
+
+    <button type="button" class="reply-toggle" id="reply-toggle" aria-expanded="false" aria-controls="reply-wrap">
+      Write back to us
+      <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 5l4.5 4.5L11.5 5"/></svg>
+    </button>
+
+    <div class="reply-wrap" id="reply-wrap">
+    <div class="reply-inner" inert>
+    <div class="reply-slip">
+    <div class="reply-slip-head"><strong>Your reply</strong><span>To: The ScholarTrack team</span></div>
+    <form id="reply-form" novalidate>
+      <div class="form-body">
+        <div class="q">
+          <label for="challenge">What's the biggest headache in running your school right now?</label>
+          <p class="note">Tell us the story: what happens, how often, and what it costs you in time or stress.</p>
+          <textarea id="challenge" name="biggest_challenge" rows="4" required></textarea>
+        </div>
+
+        <fieldset class="q">
+          <legend>Which of these feel like a struggle today? <span class="optional">(tick any)</span></legend>
+          <div class="checks">
+            <label><input type="checkbox" name="pain_points" value="Enrollment & admissions">Enrollment &amp; admissions</label>
+            <label><input type="checkbox" name="pain_points" value="Tuition, fees & payments">Tuition, fees &amp; payments</label>
+            <label><input type="checkbox" name="pain_points" value="Grades & report cards">Grades &amp; report cards</label>
+            <label><input type="checkbox" name="pain_points" value="Attendance">Attendance</label>
+            <label><input type="checkbox" name="pain_points" value="Talking with parents">Talking with parents</label>
+            <label><input type="checkbox" name="pain_points" value="Class schedules">Class schedules</label>
+            <label><input type="checkbox" name="pain_points" value="Student records">Student records</label>
+            <label><input type="checkbox" name="pain_points" value="Government / DepEd reports">Government / DepEd reports</label>
+            <label><input type="checkbox" name="pain_points" value="Teacher workload & paperwork">Teacher workload &amp; paperwork</label>
+            <label><input type="checkbox" name="pain_points" value="Staff & payroll">Staff &amp; payroll</label>
+          </div>
+        </fieldset>
+
+        <div class="q">
+          <label for="wish">If you had a magic wand, what would a school system do for you? <span class="optional">(optional)</span></label>
+          <textarea id="wish" name="wish" rows="3"></textarea>
+        </div>
+
+        <div class="q">
+          <label for="tools">What do you use to keep track of things today? <span class="optional">(optional)</span></label>
+          <input type="text" id="tools" name="current_tools" placeholder="Excel, notebooks, another system…">
+        </div>
+
+        <p class="ps-label" style="margin:40px 0 12px">And a little about you <span class="optional">(optional)</span></p>
+        <div class="pair">
+          <div class="q">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name">
+          </div>
+          <div class="q">
+            <label for="role">Your role</label>
+            <select id="role" name="role">
+              <option value=""></option>
+              <option>Founder / Owner</option>
+              <option>School Director / Principal</option>
+              <option>Administrator / Registrar</option>
+              <option>Finance / Cashier</option>
+              <option>Teacher</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="q">
+            <label for="school">School</label>
+            <input type="text" id="school" name="school" autocomplete="organization">
+          </div>
+          <div class="q">
+            <label for="size">Number of students</label>
+            <select id="size" name="school_size">
+              <option value=""></option>
+              <option>Under 100</option>
+              <option>100 – 300</option>
+              <option>300 – 1,000</option>
+              <option>1,000 – 3,000</option>
+              <option>More than 3,000</option>
+              <option>Still planning our school</option>
+            </select>
+          </div>
+        </div>
+        <div class="q">
+          <label for="email">Email, if you'd like us to write back</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" name="open_to_call" value="yes">
+          <span>I'm happy to have a short conversation with the ScholarTrack team.</span>
+        </label>
+
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <button type="submit" id="send">Send my reply</button><span class="req-note">Only the first question is needed.</span>
+        <p class="form-error" id="form-error" role="alert"></p>
+      </div>
+
+      <div class="thanks" role="status" aria-live="polite">
+        <p>Salamat, thank you for writing back.</p>
+        <p>Your reply just became part of how ScholarTrack gets built. If you left your email, you'll hear from one of us personally.</p>
+      </div>
+    </form>
+    </div>
+    </div>
+    </div>
+  </section>
+</main>
+
+<footer>ScholarTrack &middot; 2026</footer>
+
+<script>
+  // ---------------------------------------------------------------
+  // WHERE REPLIES GO
+  // Paste a form endpoint here (e.g. Formspree: https://formspree.io/f/xxxxxxx,
+  // or a Google Apps Script / Getform / Basin URL that accepts POSTed form data).
+  // While empty, the form runs in preview mode: it shows the thank-you note
+  // and logs the answers to the browser console, but nothing is sent anywhere.
+  // ---------------------------------------------------------------
+  const FORM_ENDPOINT = "";
+
+  // Expand / collapse the reply slip
+  const toggle = document.getElementById("reply-toggle");
+  const wrap = document.getElementById("reply-wrap");
+  const inner = wrap.querySelector(".reply-inner");
+  function setOpen(open) {
+    wrap.classList.toggle("open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    inner.inert = !open;
+    if (open) setTimeout(() => document.getElementById("challenge").focus({ preventScroll: true }), 300);
+  }
+  toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
+  if (location.hash === "#reply") setOpen(true);
+
+  const form = document.getElementById("reply-form");
+  const errorEl = document.getElementById("form-error");
+  const btn = document.getElementById("send");
+
+  function showError(msg, field) {
+    errorEl.textContent = msg;
+    errorEl.style.display = "block";
+    field.focus();
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    errorEl.style.display = "none";
+
+    if (!form.biggest_challenge.value.trim()) {
+      return showError("Please tell us at least your biggest headache. Even one sentence helps.", form.biggest_challenge);
+    }
+    if (form.email.value && !form.email.checkValidity()) {
+      return showError("That email address doesn't look quite right.", form.email);
+    }
+
+    const data = new FormData(form);
+    if (data.get("_gotcha")) return; // bot
+
+    btn.disabled = true;
+    btn.textContent = "Sending…";
+
+    try {
+      if (FORM_ENDPOINT) {
+        const res = await fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } });
+        if (!res.ok) throw new Error("Request failed");
+      } else {
+        const preview = {};
+        for (const [k, v] of data.entries()) preview[k] = preview[k] ? [].concat(preview[k], v) : v;
+        console.info("[preview mode] Reply not sent. Set FORM_ENDPOINT to collect replies.", preview);
+      }
+      form.classList.add("sent");
+    } catch (err) {
+      errorEl.textContent = "Sorry, something went wrong sending your reply. Please try again in a moment.";
+      errorEl.style.display = "block";
+      btn.disabled = false;
+      btn.textContent = "Send my reply";
+    }
+  });
+</script>
+</body>
+</html>
