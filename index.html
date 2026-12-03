@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Letter to School Founders · ScholarTrack</title>
-<meta name="description" content="An open letter from the ScholarTrack team to school founders and leaders. Tell us what's hard about running your school.">
-<meta property="og:title" content="Dear school founders and leaders, a letter from ScholarTrack">
-<meta property="og:description" content="Tell us what's hard about running your school. We'll build ScholarTrack around your answers.">
+<title>A Letter to Our Schools · ScholarTrack</title>
+<meta name="description" content="An open letter from the ScholarTrack team to school founders, leaders, staff and college students. Tell us what you'd fix first at your school.">
+<meta property="og:title" content="Dear school founders, leaders and staff, a letter from ScholarTrack">
+<meta property="og:description" content="Which problems sound familiar? What would you fix first? We'll build ScholarTrack around your answers.">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -180,9 +180,15 @@
     .reply-slip-head span { display: none; }
     footer { padding: 0 20px 32px; margin-top: 0; }
   }
+  .consents { margin: 8px 0 32px; display: grid; gap: 12px; }
+  .consents .consent { margin: 0; }
+  .consents legend { font-family: var(--font-head); font-weight: 700; color: var(--navy); margin-bottom: 8px; padding: 0; }
+  .age { display: none; margin: 0 0 24px; }
+  .age.show { display: flex; }
 </style>
 </head>
 <body>
+
 
 <main class="sheet">
   <header class="letterhead">
@@ -190,23 +196,22 @@
       <img src="assets/mark.svg" alt="" width="26" height="29">
       <span class="brand-word">Scholar<span>Track</span></span>
     </span>
-    <span class="date">November 2026</span>
+    <span class="date">December 2026</span>
   </header>
 
-  <p class="to">To the founders, owners, principals and administrators of our schools</p>
+  <p class="to">To the founders, owners, principals, presidents, deans, registrars and teachers of our schools, and to college students</p>
 
-  <p class="salutation">Dear school founders and leaders,</p>
+  <p class="salutation">Dear school founders, leaders and staff,</p>
 
-  <p>We're Cortanatech Solutions, the team building ScholarTrack, a school management system for schools like yours.</p>
+  <p>We're CortanaTech Solutions, the team building ScholarTrack, a school management system for schools like yours, from basic education to college. We plan to launch it in 2027.</p>
 
   <p>Thank you for running a school. It's harder than most people imagine. Whether you have 50 students or 5,000, <strong>your work matters.</strong></p>
 
-  <p>We suspect a lot of your time goes to enrollments, tuition, grades, attendance, reports and letters to parents, spread across notebooks, spreadsheets and group chats. But that's only our guess. We'd rather hear it from you:</p>
+  <p>We suspect a lot of your time goes to enrollment, requirements, grades, tuition, clearance and reports, spread across notebooks, spreadsheets and group chats. But that's only our guess. We'd rather hear it from you:</p>
 
   <ol class="asks">
-    <li>What part of running your school takes up more time than it should?</li>
-    <li>What do you wish you could see or know about your school at a glance?</li>
-    <li>If a school system could take one headache off your plate tomorrow, which would it be?</li>
+    <li>Which of these problems sound familiar at your school?</li>
+    <li>If you could fix one thing first, what would it be?</li>
   </ol>
 
   <p>There are no wrong answers. A real person on our team reads every reply, and what you tell us will shape what ScholarTrack becomes.</p>
@@ -217,7 +222,7 @@
   </div>
 
   <section class="ps" id="reply">
-    <p><span class="ps-label">P.S.</span> Got five minutes? Write back right here, as much or as little as you like. We'll only use what you share to shape ScholarTrack, never sell or pass it on.</p>
+    <p><span class="ps-label">P.S.</span> Got five minutes? Write back right here, as much or as little as you like. We'll only quote you if you say yes, and only by role and region, never by name or school. We never sell or pass on what you share.</p>
 
     <button type="button" class="reply-toggle" id="reply-toggle" aria-expanded="false" aria-controls="reply-wrap">
       Write back to us
@@ -229,32 +234,30 @@
     <div class="reply-slip">
     <div class="reply-slip-head"><strong>Your reply</strong><span>To: The ScholarTrack team</span></div>
     <form id="reply-form" novalidate>
+      <input type="hidden" name="form_version" value="schools-stage1-2026-12">
       <div class="form-body">
-        <div class="q">
-          <label for="challenge">What's the biggest headache in running your school right now?</label>
-          <p class="note">Tell us the story: what happens, how often, and what it costs you in time or stress.</p>
-          <textarea id="challenge" name="biggest_challenge" rows="4" required></textarea>
-        </div>
-
         <fieldset class="q">
-          <legend>Which of these feel like a struggle today? <span class="optional">(tick any)</span></legend>
+          <legend>Which of these sound familiar? <span class="optional">(tick any)</span></legend>
           <div class="checks">
-            <label><input type="checkbox" name="pain_points" value="Enrollment & admissions">Enrollment &amp; admissions</label>
-            <label><input type="checkbox" name="pain_points" value="Tuition, fees & payments">Tuition, fees &amp; payments</label>
-            <label><input type="checkbox" name="pain_points" value="Grades & report cards">Grades &amp; report cards</label>
-            <label><input type="checkbox" name="pain_points" value="Attendance">Attendance</label>
-            <label><input type="checkbox" name="pain_points" value="Talking with parents">Talking with parents</label>
-            <label><input type="checkbox" name="pain_points" value="Class schedules">Class schedules</label>
-            <label><input type="checkbox" name="pain_points" value="Student records">Student records</label>
-            <label><input type="checkbox" name="pain_points" value="Government / DepEd reports">Government / DepEd reports</label>
-            <label><input type="checkbox" name="pain_points" value="Teacher workload & paperwork">Teacher workload &amp; paperwork</label>
-            <label><input type="checkbox" name="pain_points" value="Staff & payroll">Staff &amp; payroll</label>
+            <label><input type="checkbox" name="problems" value="Long enrollment and subject loading">Long enrollment and subject loading</label>
+            <label><input type="checkbox" name="problems" value="Lost or incomplete requirements">Lost or incomplete requirements</label>
+            <label><input type="checkbox" name="problems" value="Grades and report cards in spreadsheets">Grades and report cards in spreadsheets</label>
+            <label><input type="checkbox" name="problems" value="Tuition and payment tracking">Tuition and payment tracking</label>
+            <label><input type="checkbox" name="problems" value="Slow clearance processing">Slow clearance processing</label>
+            <label><input type="checkbox" name="problems" value="Attendance">Attendance</label>
+            <label><input type="checkbox" name="problems" value="Talking with parents">Talking with parents</label>
+            <label><input type="checkbox" name="problems" value="Government reports (DepEd, CHED, TESDA)">Government reports (DepEd, CHED, TESDA)</label>
+            <label><input type="checkbox" name="problems" value="Teacher workload and paperwork">Teacher workload and paperwork</label>
+            <label><input type="checkbox" name="problems" value="Running online and in-person classes together">Running online and in-person classes together</label>
+            <label><input type="checkbox" name="problems" value="Students falling behind unnoticed">Students falling behind unnoticed</label>
+            <label><input type="checkbox" name="problems" value="Too many separate apps">Too many separate apps</label>
           </div>
         </fieldset>
 
         <div class="q">
-          <label for="wish">If you had a magic wand, what would a school system do for you? <span class="optional">(optional)</span></label>
-          <textarea id="wish" name="wish" rows="3"></textarea>
+          <label for="fix-first">If you could fix one problem first, what would it be?</label>
+          <p class="note">In your own words: what happens, how often, and what it costs you or your students.</p>
+          <textarea id="fix-first" name="fix_first" rows="4" required></textarea>
         </div>
 
         <div class="q">
@@ -265,24 +268,39 @@
         <p class="ps-label" style="margin:40px 0 12px">And a little about you <span class="optional">(optional)</span></p>
         <div class="pair">
           <div class="q">
-            <label for="name">Your name</label>
-            <input type="text" id="name" name="name" autocomplete="name">
-          </div>
-          <div class="q">
             <label for="role">Your role</label>
             <select id="role" name="role">
               <option value=""></option>
-              <option>Founder / Owner</option>
-              <option>School Director / Principal</option>
-              <option>Administrator / Registrar</option>
+              <option>Founder / Owner / President</option>
+              <option>Principal / School director</option>
+              <option>Dean / Program head</option>
+              <option>Registrar / Records</option>
+              <option>Teacher / Faculty</option>
               <option>Finance / Cashier</option>
-              <option>Teacher</option>
+              <option>College student (18+)</option>
               <option>Other</option>
             </select>
           </div>
           <div class="q">
-            <label for="school">School</label>
-            <input type="text" id="school" name="school" autocomplete="organization">
+            <label for="school-type">Type of school</label>
+            <select id="school-type" name="school_type">
+              <option value=""></option>
+              <option>Basic education (K–12)</option>
+              <option>College or university</option>
+              <option>Both basic education and college</option>
+              <option>Still planning our school</option>
+            </select>
+          </div>
+          <div class="q">
+            <label for="region">Region</label>
+            <select id="region" name="region">
+              <option value=""></option>
+              <option>Metro Manila</option>
+              <option>Luzon (outside Metro Manila)</option>
+              <option>Visayas</option>
+              <option>Mindanao</option>
+              <option>Outside the Philippines</option>
+            </select>
           </div>
           <div class="q">
             <label for="size">Number of students</label>
@@ -293,23 +311,38 @@
               <option>300 – 1,000</option>
               <option>1,000 – 3,000</option>
               <option>More than 3,000</option>
-              <option>Still planning our school</option>
             </select>
           </div>
-        </div>
-        <div class="q">
-          <label for="email">Email, if you'd like us to write back</label>
-          <input type="email" id="email" name="email" autocomplete="email">
+          <div class="q">
+            <label for="school">School</label>
+            <input type="text" id="school" name="school" autocomplete="organization">
+          </div>
+          <div class="q">
+            <label for="email">Email, so we can write back</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+          </div>
         </div>
 
-        <label class="consent">
-          <input type="checkbox" name="open_to_call" value="yes">
-          <span>I'm happy to have a short conversation with the ScholarTrack team.</span>
+        <label class="consent age" id="age-row">
+          <input type="checkbox" name="age_18_plus" value="yes" id="age">
+          <span>I'm 18 or older.</span>
         </label>
+
+        <fieldset class="consents">
+          <legend>Two separate choices <span class="optional">(both optional)</span></legend>
+          <label class="consent">
+            <input type="checkbox" name="consent_quote" value="yes">
+            <span>You may quote my answer anonymously, credited only by role and region (for example, "Registrar, Visayas"). Never my name or school.</span>
+          </label>
+          <label class="consent">
+            <input type="checkbox" name="consent_updates" value="yes">
+            <span>Send me updates about ScholarTrack by email, about once a month. I can stop them anytime.</span>
+          </label>
+        </fieldset>
 
         <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-        <button type="submit" id="send">Send my reply</button><span class="req-note">Only the first question is needed.</span>
+        <button type="submit" id="send">Send my reply</button><span class="req-note">Only the "fix first" question is needed.</span>
         <p class="form-error" id="form-error" role="alert"></p>
       </div>
 
@@ -324,7 +357,7 @@
   </section>
 </main>
 
-<footer>ScholarTrack &middot; 2026</footer>
+<footer>ScholarTrack by CortanaTech Solutions &middot; 2026</footer>
 
 <script>
   // ---------------------------------------------------------------
@@ -334,7 +367,7 @@
   // While empty, the form runs in preview mode: it shows the thank-you note
   // and logs the answers to the browser console, but nothing is sent anywhere.
   // ---------------------------------------------------------------
-  const FORM_ENDPOINT = "";
+  const FORM_ENDPOINT = "https://formspree.io/f/mwlogddl";
 
   // Expand / collapse the reply slip
   const toggle = document.getElementById("reply-toggle");
@@ -344,14 +377,23 @@
     wrap.classList.toggle("open", open);
     toggle.setAttribute("aria-expanded", String(open));
     inner.inert = !open;
-    if (open) setTimeout(() => document.getElementById("challenge").focus({ preventScroll: true }), 300);
+    if (open) setTimeout(() => form.querySelector("input[type=checkbox]").focus({ preventScroll: true }), 300);
   }
   toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
-  if (location.hash === "#reply") setOpen(true);
 
   const form = document.getElementById("reply-form");
   const errorEl = document.getElementById("form-error");
   const btn = document.getElementById("send");
+  const ageRow = document.getElementById("age-row");
+  const STUDENT = "College student (18+)";
+  if (location.hash === "#reply") setOpen(true);
+
+  // Students must confirm they're 18+ (campaign rule: adults only)
+  form.role.addEventListener("change", () => {
+    const isStudent = form.role.value === STUDENT;
+    ageRow.classList.toggle("show", isStudent);
+    if (!isStudent) form.age_18_plus.checked = false;
+  });
 
   function showError(msg, field) {
     errorEl.textContent = msg;
@@ -363,11 +405,17 @@
     e.preventDefault();
     errorEl.style.display = "none";
 
-    if (!form.biggest_challenge.value.trim()) {
-      return showError("Please tell us at least your biggest headache. Even one sentence helps.", form.biggest_challenge);
+    if (!form.fix_first.value.trim()) {
+      return showError("Please tell us the one problem you'd fix first. Even one sentence helps.", form.fix_first);
+    }
+    if (form.role.value === STUDENT && !form.age_18_plus.checked) {
+      return showError("For now we can only take replies from students who are 18 or older.", form.age_18_plus);
     }
     if (form.email.value && !form.email.checkValidity()) {
       return showError("That email address doesn't look quite right.", form.email);
+    }
+    if (form.consent_updates.checked && !form.email.value.trim()) {
+      return showError("Add your email so we can send you updates.", form.email);
     }
 
     const data = new FormData(form);
